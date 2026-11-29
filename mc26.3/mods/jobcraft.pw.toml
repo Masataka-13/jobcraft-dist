@@ -1,8 +1,8 @@
 name = "JobCraft"
-filename = "jobcraft-2.1.9-mc26.3.jar"
+filename = "jobcraft-2.2.4-mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Masataka-13/jobcraft-dist/releases/download/v2.1.9-mc26.3/jobcraft-2.1.9-mc26.3.jar"
+url = "https://github.com/Masataka-13/jobcraft-dist/releases/download/v2.2.4-mc26.3/jobcraft-2.2.4-mc26.3.jar"
 hash-format = "sha512"
-hash = "4107f7bba032693a861f117a517a527bd606846b70c00f4cbf5dfc53ac8fc7143d54ad7396c4d20be04ecdffa236548329cf7098a5b56b85cec8ed33671205b9"
+hash = "5a9499818115ebcc07c4de98ad19816fd54130b0762ce34908d4f69521feef571f82ddb0af3621c6344fd54b62c7ff27602f38c4e3d7cf1345f2afbbce6fe8c0"
