@@ -1,12 +1,12 @@
 name = "JobCraft (26.3)"
 author = "Masataka"
 pack-format = "packwiz:1.1.0"
-version = "2.2.13+mc26.3"
+version = "2.2.26+mc26.3"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "dfc28d54dfc43c375ed518f4720459d0d14c05c67ce40ed6d3e0bb4e3c8a0044"
+hash = "915d281202eb104ace7100eaeabe49cb5fea35d7ef86547fc8bcbb2b7e7ff672"
 
 [versions]
 minecraft = "26.3"
