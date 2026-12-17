@@ -6,7 +6,7 @@ version = "2.3.93+mc26.3"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2bc9d953bce01ede77348696c4a256458817d32e3bff1bbf7339a23b8407c198"
+hash = "410a48789fd1a0ce04e07b48e201774493c8437fb7438f193563ce9f578a0c62"
 
 [versions]
 minecraft = "26.3"
