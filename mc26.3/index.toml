@@ -94,7 +94,7 @@ hash = "a403962feb197e053dd61ecfe7dd27b029fc77f3b9d57c5274c8a1578e9a3c79"
 
 [[files]]
 file = "mods/jobcraft.pw.toml"
-hash = "dac8b0b787db87d9391db3dad6aac328a53e4d801606f7b4967d87ed8ce8161a"
+hash = "d61dc5d970ac04480abff6a688e86990a64919d467ba6cd038f898028cfd8410"
 metafile = true
 
 [[files]]
