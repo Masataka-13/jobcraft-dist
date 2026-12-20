@@ -89,12 +89,12 @@ hash = "8f14c2f2e1d5812d2f1eed9cba685a5b3b1281abf290861ae124e7a9e5e7237c"
 metafile = true
 
 [[files]]
-file = "mods/jobcraft-visuals-1.6.4-mc26.3.jar"
-hash = "a403962feb197e053dd61ecfe7dd27b029fc77f3b9d57c5274c8a1578e9a3c79"
+file = "mods/jobcraft-visuals-1.6.5-mc26.3.jar"
+hash = "0bca7fd22d5df4c7694b9566020f0c8ff16e0b73c63671e9b979184fbd110803"
 
 [[files]]
 file = "mods/jobcraft.pw.toml"
-hash = "dcb63b4a8aeabd6bf011dbb1bc8667fd6320e94caf708b24bef97f7de392bffa"
+hash = "8140725a193dfe71ec7a3afe457998ecb0fe8891f50f6cb32e14ca938e4e858a"
 metafile = true
 
 [[files]]
