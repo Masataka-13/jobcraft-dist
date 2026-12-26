@@ -1,0 +1,18 @@
+name = "Doumi"
+filename = "doumi-fabric-0.17+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/I2H3z98O/versions/kmpSP0l4/doumi-fabric-0.17%2B26.4.jar"
+hash-format = "sha512"
+hash = "664f24cb0e7690f92d2d0ed479aab811c9aeb6475aeb269ba725ab53c72219e51563a7511b5d088f62f877835a00352ed7a56d0101d093d1c961896d061f0162"
+
+[update]
+[update.modrinth]
+mod-id = "I2H3z98O"
+version = "kmpSP0l4"
+
+[option]
+optional = true
+default = true
+description = "日本語入力：変換中の文字を入力欄の中に出す"

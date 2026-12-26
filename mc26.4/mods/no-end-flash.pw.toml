@@ -1,0 +1,13 @@
+name = "No End Flash!"
+filename = "noendflash_26.4.1-0.3.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/qgAML14g/versions/lHso3yks/noendflash_26.4.1-0.3.0.jar"
+hash-format = "sha512"
+hash = "5005f84d3179b3be398ac5c5cf97d4c24eb44f3c8cf8ff434173b535949bab36b0824bb19dc99963ba7726d4df738f5d6c5baa83792f89983aa9deb3ab0e4fe4"
+
+[update]
+[update.modrinth]
+mod-id = "qgAML14g"
+version = "lHso3yks"

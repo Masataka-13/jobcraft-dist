@@ -1,0 +1,13 @@
+name = "Modern Player Ladder"
+filename = "modern-player-ladder-3.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gEHa0QZs/versions/Yoh66ECR/modern-player-ladder-3.0.0.jar"
+hash-format = "sha512"
+hash = "ce9b26e8fdfd8da9825765daebecbc8ff47d11c8f60aa9df9480e93786b4e22c214770fff23295f81d5a294527d42c693227d8d5a413e1055f75d204f17bc85a"
+
+[update]
+[update.modrinth]
+mod-id = "gEHa0QZs"
+version = "Yoh66ECR"

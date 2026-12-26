@@ -1,0 +1,208 @@
+hash-format = "sha256"
+
+[[files]]
+file = "jobcraft-launch.ps1"
+hash = "e13b9964a9f225daf954700bff22353378a63ed053f3c0bc2d74eaae9212066c"
+
+[[files]]
+file = "jobcraft-launch.sh"
+hash = "59a157ae25851c2c81a82786e923cb06eb0f66e4d434b8a34f3ee10cef763fc8"
+
+[[files]]
+file = "mods/bl4cks-sit.pw.toml"
+hash = "5a42640f155c137b68d896b9fba3d36f0db6142c11db37e46dc423d953148c3d"
+metafile = true
+
+[[files]]
+file = "mods/bobby.pw.toml"
+hash = "b9c7c77eba9b55fb2e68ab8d5fc6b010935e6b525a4f4d7e9f192056ea470a78"
+metafile = true
+
+[[files]]
+file = "mods/borderless-fullscreen.pw.toml"
+hash = "2f88cd9f4e7c54d05186c1fbc0f4e8412eb67f02e0e7d43beeaab80b960ebb72"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
+metafile = true
+
+[[files]]
+file = "mods/doumi.pw.toml"
+hash = "bf28476292d5bf94abcd8931a6e348fc9f72a94d376e93fbaf7eebd9c62d1346"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/flashback.pw.toml"
+hash = "bdce02f097c1a53882f1ca15eb9199b16dad4bb64acafdf41b4aa5f299a5eb42"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "d3829bbeff5ab4d98970e1ceaec29536024f01d575fa816e15d31f8b0c9901cd"
+metafile = true
+
+[[files]]
+file = "mods/freecam.pw.toml"
+hash = "a3b309d326261e3013c59bb55370d1c5a344a7672179dad58f34383f47f9f4b0"
+metafile = true
+
+[[files]]
+file = "mods/gamma-utils.pw.toml"
+hash = "d588a13f0df2f36065a37d6dda59a25a3b8935433247aa9de1515bcc04d6c8f6"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "ed3f860ddcb96f0e9d3ab01c89f82302316f8afa21d74dc1b45d795c548ad005"
+metafile = true
+
+[[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "b8b68e01262690ff029360462c3253393ac6d15352a6a97cbb703d8a5a151f55"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "f3e9b31c0b37f9981ccf83fdf9c09eec3d6e30acd57fd3938903dac195897385"
+metafile = true
+
+[[files]]
+file = "mods/jobcraft-visuals-1.6.6-mc26.4.jar"
+hash = "91db30fda005f33e7cd4e5348e3319828054123f59eae8a638cce6668b9140e2"
+
+[[files]]
+file = "mods/jobcraft.pw.toml"
+hash = "0513c8f57bea7b6ab13d81df21ac61792abf5fb3982e8218651b400e50dfb308"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "e85e9715b503e3b6da2b1cbba759278151607d3589a161c26a1ba29bff853b3d"
+metafile = true
+
+[[files]]
+file = "mods/litematica-printer.pw.toml"
+hash = "93982b4b3a7f5702cb53ae23dbe02845cdb071b71378636cde9fa1bbc69e7610"
+metafile = true
+
+[[files]]
+file = "mods/litematica.pw.toml"
+hash = "2e8ee2e74acd1530d903a9951d8f48a842a5294c34a2be4596c56c66af0575f5"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "4906072aba45ef0bacdba28be961e73bbcbd4fc66b28365f548e70a998fbeaa1"
+metafile = true
+
+[[files]]
+file = "mods/locator-heads.pw.toml"
+hash = "3bb05d48a528a42b559644d68363a8f691324f277d64a5670180adfc6625d463"
+metafile = true
+
+[[files]]
+file = "mods/malilib-ime.pw.toml"
+hash = "ff79e33fad651e971116d6fa29a2faaa64c70ba1a81de95916b99e35d2b73fd8"
+metafile = true
+
+[[files]]
+file = "mods/malilib.pw.toml"
+hash = "0776cb80decbbcdd922b7f7f190543ba8178db741214b51746180641ab405856"
+metafile = true
+
+[[files]]
+file = "mods/mc-mob-filter.pw.toml"
+hash = "75b5f8038b55e017f161617d945c39cca369ee4ed56141e64a3a1f6602959023"
+metafile = true
+
+[[files]]
+file = "mods/minihud.pw.toml"
+hash = "2209cff78f1900112a5e5564dc7ccb72aa4b1361b9de3d7ef2d7434eba775c5b"
+metafile = true
+
+[[files]]
+file = "mods/modern-player-ladder.pw.toml"
+hash = "2e53e3d4e699e73d582bca6688e2f812e4ecc614eb0bbb0b191939c4fe9f59d4"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "5f8a38f3bf3b7a8599b24d05a84100c418550cfdad4e3a394cc7380ed0f885d8"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
+metafile = true
+
+[[files]]
+file = "mods/no-end-flash.pw.toml"
+hash = "69a62f6fd500083a739cff7bf9afa317c91ad8e91d6d9a8da8733e00ec71ddee"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "f28d04fb47f15af9fc3c13fc2637599b4faaf4b5a871c4c96194377c32d60128"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "55a588626ed951aab90a12bf2683ba169d29d7fe6790aab74ce16407346cf1e3"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
+metafile = true
+
+[[files]]
+file = "mods/syncmatica.pw.toml"
+hash = "8d25506180c824474ff74d93066246350b3d08e8cd470b166212bcc12f900929"
+metafile = true
+
+[[files]]
+file = "mods/tweakeroo.pw.toml"
+hash = "3bf554ff39c675183712aaf201c8f9c7baa3ac549c59cd13bb1159bbf06f183e"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "8d570933cc774cb0866fe85ea81e41c2f62792326709661aee886bfa15fc8024"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "82ab906b13ddca91868dc285709222d775797d77fc60375ec3f0fa973c9e2526"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "b82260ebe4aa3e2fee6c119de5b6e9dc51e60d254dedbe258df480c1ce879b2b"
+metafile = true

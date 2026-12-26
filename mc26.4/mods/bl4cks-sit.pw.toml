@@ -1,0 +1,13 @@
+name = "Sit"
+filename = "sit-fabric-26.4.1-1.5.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VKXzIykF/versions/QuhCT2SB/sit-fabric-26.4.1-1.5.3.jar"
+hash-format = "sha512"
+hash = "3d48aa69ca22d82400133599ddce78ce337672f6fa18354f8e5600a31b46607667f49b54b3249444a51ff11854976c1122f0725ed98a7a8b2df2854298ff496f"
+
+[update]
+[update.modrinth]
+mod-id = "VKXzIykF"
+version = "QuhCT2SB"

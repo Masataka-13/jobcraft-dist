@@ -1,0 +1,18 @@
+name = "MaLiLib IME"
+filename = "malilibime-1.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6yaSbIJZ/versions/8O0uo0EJ/malilibime-1.2.0.jar"
+hash-format = "sha512"
+hash = "a8d04d7d7274c61b9e17bf1b6223cf5c02033d4f526f31c571390e337e6a26c75723159d68e9047be4e81139f6bb9347055b508772c72b0bcc7992888e158043"
+
+[update]
+[update.modrinth]
+mod-id = "6yaSbIJZ"
+version = "8O0uo0EJ"
+
+[option]
+optional = true
+default = true
+description = "日本語入力：Litematica・MiniHUD・Tweakeroo の入力欄で使えるように"
