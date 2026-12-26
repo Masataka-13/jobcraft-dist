@@ -7,7 +7,7 @@
 #    so packwiz sees them as installed and does not download them again.
 # 2. Runs packwiz (updates the pack).
 # 3. Renames those mods back to *.jar.disabled, so they stay unchecked.
-# Also removes leftover *.duplicate files.
+# Also removes leftover *.duplicate files, and moves Custom Names (no 26.4 version) to mods-26.3-old.
 # Works with the bash 3.2 that comes with macOS.
 
 PACK='https://raw.githubusercontent.com/Masataka-13/jobcraft-dist/main/mc26.4/pack.toml'
@@ -36,6 +36,15 @@ for f in "$MODS"/*.duplicate; do
 	[ -e "$f" ] || continue
 	echo "[JobCraft] remove $(basename "$f")"
 	rm -f "$f"
+done
+
+# mods that do not work on 26.4 and are not in the pack (added by hand before) -> mods-26.3-old
+# Custom Names: no 26.4 version, and JobCraft has /name now (2026-12-26)
+for f in "$MODS"/customname-*; do
+	[ -e "$f" ] || continue
+	mkdir -p "$MC/mods-26.3-old"
+	echo "[JobCraft] move $(basename "$f") to mods-26.3-old (does not work on 26.4)"
+	mv -f "$f" "$MC/mods-26.3-old/"
 done
 
 # 1. unchecked mods -> *.jar for a moment

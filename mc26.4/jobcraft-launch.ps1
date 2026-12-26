@@ -7,7 +7,7 @@
 #      so packwiz sees them as installed and does not download them again.
 #   2. Runs packwiz without a window (updates the pack quietly).
 #   3. Renames those mods back to *.jar.disabled, so they stay unchecked.
-#   Also removes leftover *.duplicate files.
+#   Also removes leftover *.duplicate files, and moves Custom Names (no 26.4 version) to mods-26.3-old.
 #   If a disabled mod got a new version (new file name), the new version comes back checked.
 # Messages are in English on purpose (the Prism log may not show Japanese correctly).
 
@@ -41,6 +41,15 @@ if (-not (Test-Path $boot)) {
 Get-ChildItem -LiteralPath $mods -Filter '*.duplicate' -ErrorAction SilentlyContinue | ForEach-Object {
 	Write-Host "[JobCraft] remove $($_.Name)"
 	Remove-Item -LiteralPath $_.FullName -Force
+}
+
+# mods that do not work on 26.4 and are not in the pack (added by hand before) -> mods-26.3-old
+# Custom Names: no 26.4 version, and JobCraft has /name now (2026-12-26)
+$old = Join-Path $mc 'mods-26.3-old'
+Get-ChildItem -LiteralPath $mods -Filter 'customname-*' -ErrorAction SilentlyContinue | ForEach-Object {
+	New-Item -ItemType Directory -Force $old | Out-Null
+	Write-Host "[JobCraft] move $($_.Name) to mods-26.3-old (does not work on 26.4)"
+	Move-Item -LiteralPath $_.FullName -Destination (Join-Path $old $_.Name) -Force
 }
 
 # 1. unchecked mods -> *.jar for a moment

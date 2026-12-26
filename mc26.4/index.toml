@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "jobcraft-launch.ps1"
-hash = "e13b9964a9f225daf954700bff22353378a63ed053f3c0bc2d74eaae9212066c"
+hash = "dc557ccca9a3a6a99452c3672aedd030a8f8a048455f6f0c3a7e44314484d6c1"
 
 [[files]]
 file = "jobcraft-launch.sh"
-hash = "59a157ae25851c2c81a82786e923cb06eb0f66e4d434b8a34f3ee10cef763fc8"
+hash = "f5b8887100e1555c1960d3009e691a2d1ff6aaa01ca108d83d34b3b25d52128c"
 
 [[files]]
 file = "mods/bl4cks-sit.pw.toml"
