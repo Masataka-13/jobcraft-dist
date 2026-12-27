@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "jobcraft-launch.ps1"
-hash = "dc557ccca9a3a6a99452c3672aedd030a8f8a048455f6f0c3a7e44314484d6c1"
+hash = "3eed685ca7d0e2cff831974f9749928def23f4bb69a8bc0065a3cb92fe1326f6"
 
 [[files]]
 file = "jobcraft-launch.sh"

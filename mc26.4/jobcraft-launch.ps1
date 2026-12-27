@@ -69,8 +69,42 @@ try {
 	# 2. update the pack
 	# Prism gives javaw.exe (no console). PowerShell does not wait for javaw, so wait with Start-Process -Wait.
 	# -g = no window (no "update" window, no "optional mods" question). Optional mods are chosen in Prism (checkboxes).
-	$p = Start-Process -FilePath $java -ArgumentList @('-jar', "`"$boot`"", '-g', $pack) -WorkingDirectory $mc -Wait -PassThru -NoNewWindow
-	Write-Host "[JobCraft] packwiz finished (exit code $($p.ExitCode))"
+	# Some PCs refuse Start-Process ("access denied", e.g. Smart App Control). Then try other ways (2026-12-27):
+	#   1. Start-Process with Prism's java   2. java.exe next to it, run directly   3. java from PATH
+	$ran = $false
+	try {
+		$p = Start-Process -FilePath $java -ArgumentList @('-jar', "`"$boot`"", '-g', $pack) -WorkingDirectory $mc -Wait -PassThru -NoNewWindow
+		Write-Host "[JobCraft] packwiz finished (exit code $($p.ExitCode))"
+		$ran = $true
+	}
+	catch {
+		Write-Host "[JobCraft] packwiz could not run with Start-Process: $_ (trying another way)"
+	}
+	if (-not $ran) {
+		$tries = @()
+		$console = $java -replace 'javaw\.exe$', 'java.exe'
+		if ($console -ne $java -and (Test-Path -LiteralPath $console)) { $tries += $console }
+		$tries += $java
+		$tries += 'java'
+		Push-Location $mc
+		try {
+			foreach ($j in ($tries | Select-Object -Unique)) {
+				try {
+					& $j -jar $boot -g $pack 2>&1 | ForEach-Object { Write-Host $_ }
+					Write-Host "[JobCraft] packwiz finished with $j (exit code $LASTEXITCODE)"
+					$ran = $true
+					break
+				}
+				catch {
+					Write-Host "[JobCraft] packwiz could not run with ${j}: $_"
+				}
+			}
+		}
+		finally { Pop-Location }
+	}
+	if (-not $ran) {
+		Write-Host "[JobCraft] packwiz could not run at all (starting the game anyway). Mods may be old: see the JobCraft Discord for help."
+	}
 }
 catch {
 	Write-Host "[JobCraft] packwiz could not run: $_ (starting the game anyway)"
